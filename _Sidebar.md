@@ -1,0 +1,5 @@
+- [Home](https://github.com/BadWolf0081/Discordopole/wiki)
+- [Admin Commands](https://github.com/BadWolf0081/Discordopole/wiki/Admin-Commands)
+- [Boards](https://github.com/BadWolf0081/Discordopole/wiki/Boards)
+- [Commands](https://github.com/BadWolf0081/Discordopole/wiki/Commands)
+- [Misc](https://github.com/BadWolf0081/Discordopole/wiki/Misc)
